@@ -1,0 +1,19 @@
+<script>
+    var a=[6,8,9,12]
+    for(i=0;i<a.length;i++)
+    {
+        var n=a[i]
+        var sum=0;
+        if(n%i==0)
+        {
+            sum=sum+i
+        }
+        if(n==sum)
+        {
+            document.write(n+"perfect<br>")
+        }
+        else{
+            document.write(n+"not perfect<br>")
+        }
+    }
+</script>

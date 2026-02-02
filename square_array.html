@@ -1,0 +1,15 @@
+<script>
+    let a=[]
+    for(var i=0;i<5;i++){
+        a[i]=parseInt(prompt("enter the element"))
+    }
+    document.write("array<br>"+a)
+
+    let b=a.map(i=>Math.pow(i,2))
+        document.write("square value<br>"+b)
+        let c=b.filter(i=>i<50)
+        document.write("filter<br>"+c)
+        let d=c.reduce((sum,i)=>sum+i,0)
+        document.write("sum of array<br>"+d)
+
+</script>

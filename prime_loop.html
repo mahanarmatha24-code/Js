@@ -1,0 +1,24 @@
+<script>
+
+    for(let i=1; i<=100;i++){
+        let count=0;
+        for(let j=2;j<i;j++){
+    
+        if(i%j==0)
+        {
+            count++
+            break;
+        }
+        
+    }
+    if(count==0)
+        {
+            document.write(i+"prime<br>")
+        }
+        else{
+            document.write(i+"not prime<br>")
+        }
+}
+    
+
+</script>

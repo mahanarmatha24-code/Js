@@ -1,0 +1,27 @@
+<script>
+   var a=[101,150,200,30]
+   var sum=0
+    var sp=1
+    for(var i=0;i<a.length;i++)
+    {
+        var n=a[i]
+        while(n>0)
+        {
+            rem=n%10
+            sum=sum+rem
+            sp=sp*rem
+            n=paseInt(n/10)
+        }
+        
+    }
+    document.write(sum)
+    document.write(sp)
+     if(sum==sp)
+        {
+            document.write("spy number")
+        }
+        else{
+            document.write("not spy number")
+        }
+        
+</script>

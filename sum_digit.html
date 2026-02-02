@@ -1,0 +1,15 @@
+<script>
+    var a=[233,544,655]
+    for(var i=0;i<a.length;i++)
+    {
+        var n=a[i]
+       var sum=0
+        while(n>0)
+        {
+            rem=n%10
+            sum=sum+rem
+            n=parseInt(n/10)
+        }
+        document.write(sum)
+    }
+</script>
